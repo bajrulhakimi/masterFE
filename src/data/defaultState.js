@@ -1,0 +1,46 @@
+export const DEFAULT_STATE = {
+  products: [
+    {
+      id: 1,
+      name: 'PASHMINA INNER JERSEY NUTUP LEHER PREMIUM',
+      sku: 'PSH Inner',
+      harga: 'Rp34.999',
+      penjualan: 2,
+      platform: ['shopee', 'tiktok', 'lazada'],
+      emoji: 'HIJAB',
+      variants: [
+        { name: 'Dusty Pink', stok: 0, min: 5 },
+        { name: 'Cream', stok: 0, min: 5 },
+        { name: 'Soft Dusty', stok: 0, min: 5 },
+        { name: 'Olive', stok: 8, min: 5 },
+        { name: 'Maroon', stok: 12, min: 5 },
+        { name: 'Navy', stok: 4, min: 5 },
+        { name: 'Sand', stok: 6, min: 5 },
+      ],
+    },
+    {
+      id: 2,
+      name: 'HIJAB BERGO INSTAN INNER JERSEY 2IN1',
+      sku: 'Huma',
+      harga: 'Rp29.999',
+      penjualan: 0,
+      platform: ['shopee', 'tiktok'],
+      emoji: 'BERGO',
+      variants: [
+        { name: 'Lavender Muda', stok: 0, min: 5 },
+        { name: 'Expresso', stok: 999, min: 10 },
+        { name: 'Abu Muda', stok: 999, min: 10 },
+        { name: 'Putih', stok: 15, min: 10 },
+        { name: 'Hitam', stok: 22, min: 10 },
+        { name: 'Sage', stok: 7, min: 10 },
+      ],
+    },
+  ],
+  history: [],
+  listing_drafts: [],
+  apis: [
+    { id: 'sp1', platform: 'shopee', name: 'Shopee Toko 1', detail: 'Fashion ID', connected: true },
+    { id: 'tt1', platform: 'tiktok', name: 'TikTok Shop 1', detail: 'Fashion ID', connected: true },
+    { id: 'lz1', platform: 'lazada', name: 'Lazada Toko 1', detail: 'Fashion ID', connected: false },
+  ],
+}
